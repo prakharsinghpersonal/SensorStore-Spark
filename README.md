@@ -1,0 +1,1 @@
+# SensorStore-Spark\n\n**SensorStore: Distributed Feature Store - Centralized feature store leveraging the Hadoop/Spark ecosystem.**\n\n## Tech Stack\n- Apache Spark\n- Hadoop\n- SQL\n- Python\n
